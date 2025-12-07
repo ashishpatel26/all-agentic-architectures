@@ -39,6 +39,7 @@ This collection covers the full spectrum of modern agentic design, from single-a
 | **15** | **RLHF (Self-Improvement)** | An agent's output is critiqued by an "editor" agent, and the feedback is used to iteratively revise the work. High-quality outputs are saved to improve future performance. | High-Quality Content Generation, Continual Learning | [15_RLHF.ipynb](./15_RLHF.ipynb) |
 | **16** | **Cellular Automata** | A system of many simple, decentralized grid-based agents whose local interactions produce complex, emergent global behavior like optimal pathfinding. | Spatial Reasoning, Logistics, Complex System Simulation | [16_cellular_automata.ipynb](./16_cellular_automata.ipynb) |
 | **17** | **Reflexive Metacognitive** | An agent with a "self-model" that reasons about its own capabilities and limitations, choosing to act, use a tool, or escalate to a human to ensure safety. | High-Stakes Advisory (Medical, Legal, Finance) | [17_reflexive_metacognitive.ipynb](./17_reflexive_metacognitive.ipynb) |
+| **18** | **Map-Reduce** | Breaks a large task into smaller chunks, processes them in parallel (Map), and aggregates the results (Reduce) to handle massive context. | Long Document Summarization, Batch Processing | [18_map_reduce.ipynb](./18_map_reduce.ipynb) |
 
 ---
 
@@ -80,6 +81,9 @@ These architectures are critical for building agents that can be trusted in prod
 The final section explores how agents can improve over time and solve problems in novel ways.
 - The **Self-Improvement Loop** creates a mechanism for an agent to learn from feedback, analogous to RLHF.
 - **Cellular Automata** showcases how complex global behavior can emerge from simple, local rules, creating highly adaptive systems.
+
+#### Part 6: Scalability (Notebook 18)
+- **Map-Reduce** allows agents to tackle massive tasks by using parallel processing to break down and synthesize large amounts of information.
 
 </details>
 
